@@ -1,9 +1,22 @@
+# syntax=docker/dockerfile:1
+
+Alpine Linux with s6 overlay
+
+<a href="https://github.com/crazy-max/docker-alpine-s6/actions?workflow=build"><img src="https://img.shields.io/github/actions/workflow/status/crazy-max/docker-alpine-s6/build.yml?branch=master&label=build&logo=github&style=flat-square" alt="Build Status"></a> <a href="https://hub.docker.com/r/crazymax/alpine-s6/"><img src="https://img.shields.io/docker/stars/crazymax/alpine-s6.svg?style=flat-square&logo=docker" alt="Docker Stars"></a> <a href="https://hub.docker.com/r/crazymax/alpine-s6/"><img src="https://img.shields.io/docker/pulls/crazymax/alpine-s6.svg?style=flat-square&logo=docker" alt="Docker Pulls"></a> <br /><a href="https://github.com/sponsors/crazy-max"><img src="https://img.shields.io/badge/sponsor-crazy--max-181717.svg?logo=github&style=flat-square" alt="Become a sponsor"></a> <a href="https://www.paypal.me/crazyws"><img src="https://img.shields.io/badge/donate-paypal-00457c.svg?logo=paypal&style=flat-square" alt="Donate Paypal"></a>
+
+## Table of contents
+
+- [About](#about)
+- [Features](#features)
+- [Usage](#usage)
+- [Alpine image](#alpine-image)
+- [Dist image](#dist-image)
+- [Supported tags](#supported-tags)
+- [Build](#build)
+
+---
+
 <p align="center">
-  <a href="https://github.com/crazy-max/docker-alpine-s6/actions?workflow=build"><img src="https://img.shields.io/github/actions/workflow/status/crazy-max/docker-alpine-s6/build.yml?branch=master&label=build&logo=github&style=flat-square" alt="Build Status"></a>
-  <a href="https://hub.docker.com/r/crazymax/alpine-s6/"><img src="https://img.shields.io/docker/stars/crazymax/alpine-s6.svg?style=flat-square&logo=docker" alt="Docker Stars"></a>
-  <a href="https://hub.docker.com/r/crazymax/alpine-s6/"><img src="https://img.shields.io/docker/pulls/crazymax/alpine-s6.svg?style=flat-square&logo=docker" alt="Docker Pulls"></a>
-  <br /><a href="https://github.com/sponsors/crazy-max"><img src="https://img.shields.io/badge/sponsor-crazy--max-181717.svg?logo=github&style=flat-square" alt="Become a sponsor"></a>
-  <a href="https://www.paypal.me/crazyws"><img src="https://img.shields.io/badge/donate-paypal-00457c.svg?logo=paypal&style=flat-square" alt="Donate Paypal"></a>
 </p>
 
 > [!IMPORTANT]
@@ -17,7 +30,7 @@
 
 Alpine Linux with [s6 overlay](https://github.com/just-containers/s6-overlay/).
 
-> [!TIP] 
+> [!TIP]
 > Want to be notified of new releases? Check out 🔔 [Diun (Docker Image Update Notifier)](https://github.com/crazy-max/diun)
 > project!
 
@@ -43,7 +56,6 @@ This repository provides two images. The first one is built on top of alpine
 so, you can use it as a base image for your own images:
 
 ```dockerfile
-# syntax=docker/dockerfile:1
 FROM crazymax/alpine-s6
 RUN apk add --no-cache nginx
 RUN echo "daemon off;" >> /etc/nginx/nginx.conf
@@ -164,4 +176,4 @@ Thanks again for your support, it is much appreciated! :pray:
 
 ## License
 
-MIT. See `LICENSE` for more details.
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
